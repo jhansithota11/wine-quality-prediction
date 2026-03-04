@@ -44,7 +44,7 @@ Quality score of wine.
 Random Forest Classifier
 
 ## Results
-The model predicts whether wine quality is good or bad with approximately 85–90% accuracy.
+The model predicts whether wine quality is good or bad with 89% accuracy.
 
 ## Author
 Internship Machine Learning Project
